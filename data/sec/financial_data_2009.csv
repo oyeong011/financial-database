@@ -32955,3 +32955,5 @@ id,cik,ticker,company_name,fiscal_year,statement_type,field_name,value,unit
 2067329,0000740806,FMBM,F&M BANK CORP,2009,cashflow,share_buyback,54276.0,USD
 2067335,0000740806,FMBM,F&M BANK CORP,2009,cashflow,debt_issued,27400000.0,USD
 2067345,0000740806,FMBM,F&M BANK CORP,2009,cashflow,debt_repaid,32350131.0,USD
+2067540,0001282631,NLST,NETLIST INC,2009,balance,cash,9942000.0,USD
+2067663,0001282631,NLST,NETLIST INC,2009,balance,total_equity,19269000.0,USD
