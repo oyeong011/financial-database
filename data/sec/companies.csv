@@ -5654,7 +5654,7 @@ cik,ticker,company_name,exchange,collected_at,status
 0001892292,MSS,Maison Solutions Inc.,Nasdaq,2026-10-16 01:59:01,done
 0001847345,ASBP,"Aspire Biopharma Holdings, Inc.",Nasdaq,2026-10-16 02:12:14,done
 0001887673,WLDS,Wearable Devices Ltd.,Nasdaq,2026-10-16 02:13:06,done
-0000721693,CREG,Smart Powerr Corp.,Nasdaq,2026-04-06 09:11:06,done
+0000721693,CREG,Smart Powerr Corp.,Nasdaq,2026-12-04 22:00:12,done
 0001588084,TANH,TANTECH HOLDINGS LTD,Nasdaq,2026-10-16 01:52:41,done
 0001868419,CYCU,"Cycurion, Inc.",Nasdaq,2026-10-16 02:12:47,done
 0001637147,ZSPC,"zSpace, Inc.",Nasdaq,2026-04-06 09:11:08,done
@@ -6332,3 +6332,6 @@ cik,ticker,company_name,exchange,collected_at,status
 0002142855,PBT,"PBT Land & Minerals, Inc.",NYSE,2026-12-03 22:00:08,done
 0001882198,AGXI,Athena Technology Acquisition Corp. II,Nasdaq,2026-12-03 22:00:11,done
 0001932470,AGII,AgiiPlus Inc.,Nasdaq,2026-12-03 22:00:12,done
+0002161815,BN,Brookfield Corp Ltd.,NYSE,2026-12-04 22:00:08,done
+0002152859,NVGS,Navigator Gas plc,NYSE,2026-12-04 22:00:09,done
+0002137779,RACV,Research Alliance Corp V,Nasdaq,2026-12-04 22:00:11,done

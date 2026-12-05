@@ -94392,29 +94392,29 @@ id,cik,ticker,company_name,fiscal_year,statement_type,field_name,value,unit
 283979,0001847345,ASBP,"Aspire Biopharma Holdings, Inc.",2023,cashflow,investing_cf,284916127.0,USD
 283982,0001847345,ASBP,"Aspire Biopharma Holdings, Inc.",2023,cashflow,financing_cf,-284760279.0,USD
 283984,0001847345,ASBP,"Aspire Biopharma Holdings, Inc.",2023,cashflow,share_buyback,284916127.0,USD
-283987,0000721693,CREG,Smart Powerr Corp.,2023,income,operating_income,-3880433.0,USD
-283990,0000721693,CREG,Smart Powerr Corp.,2023,income,operating_expenses,3880433.0,USD
+283987,0000721693,CREG,Smart Powerr Corp.,2023,income,operating_income,-798473.0,USD
+283990,0000721693,CREG,Smart Powerr Corp.,2023,income,operating_expenses,798473.0,USD
 283993,0000721693,CREG,Smart Powerr Corp.,2023,income,rd_expense,200000.0,USD
 283995,0000721693,CREG,Smart Powerr Corp.,2023,income,interest_expense,229015.0,USD
-283997,0000721693,CREG,Smart Powerr Corp.,2023,income,pretax_income,-4387675.0,USD
-283999,0000721693,CREG,Smart Powerr Corp.,2023,income,income_tax,69652.0,USD
-284002,0000721693,CREG,Smart Powerr Corp.,2023,income,net_income,-4457327.0,USD
-284005,0000721693,CREG,Smart Powerr Corp.,2023,income,eps,-0.61,USD/shares
-284008,0000721693,CREG,Smart Powerr Corp.,2023,income,diluted_eps,-0.61,USD/shares
-284011,0000721693,CREG,Smart Powerr Corp.,2023,balance,total_assets,139135705.0,USD
-284014,0000721693,CREG,Smart Powerr Corp.,2023,balance,current_assets,139131052.0,USD
+283997,0000721693,CREG,Smart Powerr Corp.,2023,income,pretax_income,-650086.0,USD
+283999,0000721693,CREG,Smart Powerr Corp.,2023,income,income_tax,96700.0,USD
+284002,0000721693,CREG,Smart Powerr Corp.,2023,income,net_income,-746786.0,USD
+284005,0000721693,CREG,Smart Powerr Corp.,2023,income,eps,-0.1,USD/shares
+284008,0000721693,CREG,Smart Powerr Corp.,2023,income,diluted_eps,-0.1,USD/shares
+284011,0000721693,CREG,Smart Powerr Corp.,2023,balance,total_assets,136469546.0,USD
+284014,0000721693,CREG,Smart Powerr Corp.,2023,balance,current_assets,136465552.0,USD
 284017,0000721693,CREG,Smart Powerr Corp.,2023,balance,short_term_investments,68773208.0,USD
-284019,0000721693,CREG,Smart Powerr Corp.,2023,balance,non_current_assets,4653.0,USD
-284022,0000721693,CREG,Smart Powerr Corp.,2023,balance,ppe_net,4653.0,USD
-284025,0000721693,CREG,Smart Powerr Corp.,2023,balance,total_liabilities,28342512.0,USD
-284028,0000721693,CREG,Smart Powerr Corp.,2023,balance,current_liabilities,24383887.0,USD
-284031,0000721693,CREG,Smart Powerr Corp.,2023,balance,accounts_payable,71271.0,USD
-284034,0000721693,CREG,Smart Powerr Corp.,2023,balance,non_current_liabilities,3958625.0,USD
-284037,0000721693,CREG,Smart Powerr Corp.,2023,balance,total_equity,124758185.0,USD
-284040,0000721693,CREG,Smart Powerr Corp.,2023,balance,retained_earnings,-59726943.0,USD
-284043,0000721693,CREG,Smart Powerr Corp.,2023,balance,shares_outstanding,7391996.0,shares
-284046,0000721693,CREG,Smart Powerr Corp.,2023,cashflow,operating_cf,-351880.0,USD
-284048,0000721693,CREG,Smart Powerr Corp.,2023,cashflow,depreciation,612.0,USD
+284019,0000721693,CREG,Smart Powerr Corp.,2023,balance,non_current_assets,3994.0,USD
+284022,0000721693,CREG,Smart Powerr Corp.,2023,balance,ppe_net,3994.0,USD
+284025,0000721693,CREG,Smart Powerr Corp.,2023,balance,total_liabilities,27223879.0,USD
+284028,0000721693,CREG,Smart Powerr Corp.,2023,balance,current_liabilities,23873254.0,USD
+284031,0000721693,CREG,Smart Powerr Corp.,2023,balance,accounts_payable,70083.0,USD
+284034,0000721693,CREG,Smart Powerr Corp.,2023,balance,non_current_liabilities,3350625.0,USD
+284037,0000721693,CREG,Smart Powerr Corp.,2023,balance,total_equity,109245667.0,USD
+284040,0000721693,CREG,Smart Powerr Corp.,2023,balance,retained_earnings,-60497371.0,USD
+284043,0000721693,CREG,Smart Powerr Corp.,2023,balance,shares_outstanding,7963444.0,shares
+284046,0000721693,CREG,Smart Powerr Corp.,2023,cashflow,operating_cf,-68099899.0,USD
+284048,0000721693,CREG,Smart Powerr Corp.,2023,cashflow,depreciation,584.0,USD
 284049,0000721693,CREG,Smart Powerr Corp.,2023,cashflow,investing_cf,-69124086.0,USD
 284057,0001868419,CYCU,"Cycurion, Inc.",2023,income,operating_income,326411.0,USD
 284062,0001868419,CYCU,"Cycurion, Inc.",2023,income,pretax_income,-2093226.0,USD

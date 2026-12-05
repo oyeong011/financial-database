@@ -72160,3 +72160,25 @@ id,cik,ticker,company_name,fiscal_year,statement_type,field_name,value,unit
 2067765,0001282631,NLST,NETLIST INC,2016,cashflow,capex,346000.0,USD
 2067780,0001282631,NLST,NETLIST INC,2016,cashflow,financing_cf,10932000.0,USD
 2067796,0001282631,NLST,NETLIST INC,2016,cashflow,debt_repaid,305000.0,USD
+2067874,0000721693,CREG,Smart Powerr Corp.,2016,income,revenue,6645.0,USD
+2067884,0000721693,CREG,Smart Powerr Corp.,2016,income,cost_of_revenue,11654.0,USD
+2067891,0000721693,CREG,Smart Powerr Corp.,2016,income,gross_profit,-5009.0,USD
+2067899,0000721693,CREG,Smart Powerr Corp.,2016,income,operating_income,10354925.0,USD
+2067913,0000721693,CREG,Smart Powerr Corp.,2016,income,operating_expenses,1805638.0,USD
+2067932,0000721693,CREG,Smart Powerr Corp.,2016,income,interest_expense,7178248.0,USD
+2067940,0000721693,CREG,Smart Powerr Corp.,2016,income,pretax_income,641047.0,USD
+2067956,0000721693,CREG,Smart Powerr Corp.,2016,income,income_tax,-838988.0,USD
+2067971,0000721693,CREG,Smart Powerr Corp.,2016,income,net_income,1827171.0,USD
+2067987,0000721693,CREG,Smart Powerr Corp.,2016,income,eps,0.22,USD/shares
+2068003,0000721693,CREG,Smart Powerr Corp.,2016,income,diluted_eps,0.22,USD/shares
+2068019,0000721693,CREG,Smart Powerr Corp.,2016,balance,total_assets,264512065.0,USD
+2068035,0000721693,CREG,Smart Powerr Corp.,2016,balance,current_assets,75595886.0,USD
+2068052,0000721693,CREG,Smart Powerr Corp.,2016,balance,cash,47752353.0,USD
+2068069,0000721693,CREG,Smart Powerr Corp.,2016,balance,non_current_assets,188916179.0,USD
+2068085,0000721693,CREG,Smart Powerr Corp.,2016,balance,ppe_net,12558.0,USD
+2068102,0000721693,CREG,Smart Powerr Corp.,2016,balance,total_liabilities,63078884.0,USD
+2068118,0000721693,CREG,Smart Powerr Corp.,2016,balance,current_liabilities,52866099.0,USD
+2068134,0000721693,CREG,Smart Powerr Corp.,2016,balance,accounts_payable,1506924.0,USD
+2068150,0000721693,CREG,Smart Powerr Corp.,2016,balance,non_current_liabilities,10212785.0,USD
+2068170,0000721693,CREG,Smart Powerr Corp.,2016,balance,total_equity,153572334.0,USD
+2068193,0000721693,CREG,Smart Powerr Corp.,2016,balance,shares_outstanding,8310198.0,shares

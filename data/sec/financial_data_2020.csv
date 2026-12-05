@@ -95286,3 +95286,26 @@ id,cik,ticker,company_name,fiscal_year,statement_type,field_name,value,unit
 2067769,0001282631,NLST,NETLIST INC,2020,cashflow,capex,43000.0,USD
 2067784,0001282631,NLST,NETLIST INC,2020,cashflow,financing_cf,12987000.0,USD
 2067800,0001282631,NLST,NETLIST INC,2020,cashflow,debt_repaid,423000.0,USD
+2067903,0000721693,CREG,Smart Powerr Corp.,2020,income,operating_income,5827019.0,USD
+2067917,0000721693,CREG,Smart Powerr Corp.,2020,income,operating_expenses,-5827019.0,USD
+2067936,0000721693,CREG,Smart Powerr Corp.,2020,income,interest_expense,1463721.0,USD
+2067944,0000721693,CREG,Smart Powerr Corp.,2020,income,pretax_income,4050824.0,USD
+2067975,0000721693,CREG,Smart Powerr Corp.,2020,income,net_income,4050824.0,USD
+2067991,0000721693,CREG,Smart Powerr Corp.,2020,income,eps,1.58,USD/shares
+2068007,0000721693,CREG,Smart Powerr Corp.,2020,income,diluted_eps,1.58,USD/shares
+2068023,0000721693,CREG,Smart Powerr Corp.,2020,balance,total_assets,137137520.0,USD
+2068039,0000721693,CREG,Smart Powerr Corp.,2020,balance,current_assets,108203797.0,USD
+2068056,0000721693,CREG,Smart Powerr Corp.,2020,balance,cash,107804013.0,USD
+2068062,0000721693,CREG,Smart Powerr Corp.,2020,balance,accounts_receivable,308677.0,USD
+2068073,0000721693,CREG,Smart Powerr Corp.,2020,balance,non_current_assets,28933723.0,USD
+2068106,0000721693,CREG,Smart Powerr Corp.,2020,balance,total_liabilities,44983327.0,USD
+2068122,0000721693,CREG,Smart Powerr Corp.,2020,balance,current_liabilities,39042407.0,USD
+2068138,0000721693,CREG,Smart Powerr Corp.,2020,balance,accounts_payable,76074.0,USD
+2068154,0000721693,CREG,Smart Powerr Corp.,2020,balance,non_current_liabilities,5940920.0,USD
+2068174,0000721693,CREG,Smart Powerr Corp.,2020,balance,total_equity,92154193.0,USD
+2068181,0000721693,CREG,Smart Powerr Corp.,2020,balance,retained_earnings,-43026465.0,USD
+2068197,0000721693,CREG,Smart Powerr Corp.,2020,balance,shares_outstanding,3177050.0,shares
+2068210,0000721693,CREG,Smart Powerr Corp.,2020,cashflow,operating_cf,82248467.0,USD
+2068223,0000721693,CREG,Smart Powerr Corp.,2020,cashflow,investing_cf,-1885.0,USD
+2068233,0000721693,CREG,Smart Powerr Corp.,2020,cashflow,capex,1885.0,USD
+2068241,0000721693,CREG,Smart Powerr Corp.,2020,cashflow,financing_cf,3497187.0,USD

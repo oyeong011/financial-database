@@ -57970,3 +57970,29 @@ id,cik,ticker,company_name,fiscal_year,statement_type,field_name,value,unit
 2067761,0001282631,NLST,NETLIST INC,2012,cashflow,capex,1698000.0,USD
 2067776,0001282631,NLST,NETLIST INC,2012,cashflow,financing_cf,5834000.0,USD
 2067792,0001282631,NLST,NETLIST INC,2012,cashflow,debt_repaid,1292000.0,USD
+2067870,0000721693,CREG,Smart Powerr Corp.,2012,income,revenue,1245805.0,USD
+2067878,0000721693,CREG,Smart Powerr Corp.,2012,income,cost_of_revenue,0.0,USD
+2067887,0000721693,CREG,Smart Powerr Corp.,2012,income,gross_profit,1245805.0,USD
+2067895,0000721693,CREG,Smart Powerr Corp.,2012,income,operating_income,13817613.0,USD
+2067909,0000721693,CREG,Smart Powerr Corp.,2012,income,operating_expenses,5662212.0,USD
+2067928,0000721693,CREG,Smart Powerr Corp.,2012,income,interest_expense,9246975.0,USD
+2067952,0000721693,CREG,Smart Powerr Corp.,2012,income,income_tax,2922253.0,USD
+2067967,0000721693,CREG,Smart Powerr Corp.,2012,income,net_income,3406995.0,USD
+2067983,0000721693,CREG,Smart Powerr Corp.,2012,income,eps,0.07,USD/shares
+2067999,0000721693,CREG,Smart Powerr Corp.,2012,income,diluted_eps,0.07,USD/shares
+2068015,0000721693,CREG,Smart Powerr Corp.,2012,balance,total_assets,202296601.0,USD
+2068031,0000721693,CREG,Smart Powerr Corp.,2012,balance,current_assets,60621600.0,USD
+2068048,0000721693,CREG,Smart Powerr Corp.,2012,balance,cash,45004304.0,USD
+2068065,0000721693,CREG,Smart Powerr Corp.,2012,balance,non_current_assets,141675001.0,USD
+2068081,0000721693,CREG,Smart Powerr Corp.,2012,balance,ppe_net,68305.0,USD
+2068098,0000721693,CREG,Smart Powerr Corp.,2012,balance,total_liabilities,82940964.0,USD
+2068114,0000721693,CREG,Smart Powerr Corp.,2012,balance,current_liabilities,59983711.0,USD
+2068130,0000721693,CREG,Smart Powerr Corp.,2012,balance,accounts_payable,239722.0,USD
+2068146,0000721693,CREG,Smart Powerr Corp.,2012,balance,non_current_liabilities,22957253.0,USD
+2068161,0000721693,CREG,Smart Powerr Corp.,2012,balance,long_term_debt,3711658.0,USD
+2068166,0000721693,CREG,Smart Powerr Corp.,2012,balance,total_equity,114979201.0,USD
+2068189,0000721693,CREG,Smart Powerr Corp.,2012,balance,shares_outstanding,50224350.0,shares
+2068205,0000721693,CREG,Smart Powerr Corp.,2012,cashflow,operating_cf,42391405.0,USD
+2068220,0000721693,CREG,Smart Powerr Corp.,2012,cashflow,investing_cf,-2398265.0,USD
+2068229,0000721693,CREG,Smart Powerr Corp.,2012,cashflow,capex,1750.0,USD
+2068236,0000721693,CREG,Smart Powerr Corp.,2012,cashflow,financing_cf,-10067101.0,USD

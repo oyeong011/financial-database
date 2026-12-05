@@ -80663,3 +80663,24 @@ id,cik,ticker,company_name,fiscal_year,statement_type,field_name,value,unit
 2067767,0001282631,NLST,NETLIST INC,2018,cashflow,capex,74000.0,USD
 2067782,0001282631,NLST,NETLIST INC,2018,cashflow,financing_cf,17774000.0,USD
 2067798,0001282631,NLST,NETLIST INC,2018,cashflow,debt_repaid,345000.0,USD
+2067901,0000721693,CREG,Smart Powerr Corp.,2018,income,operating_income,-57988439.0,USD
+2067915,0000721693,CREG,Smart Powerr Corp.,2018,income,operating_expenses,66188920.0,USD
+2067934,0000721693,CREG,Smart Powerr Corp.,2018,income,interest_expense,8738148.0,USD
+2067942,0000721693,CREG,Smart Powerr Corp.,2018,income,pretax_income,-66573097.0,USD
+2067958,0000721693,CREG,Smart Powerr Corp.,2018,income,income_tax,2627458.0,USD
+2067973,0000721693,CREG,Smart Powerr Corp.,2018,income,net_income,-65996898.0,USD
+2067989,0000721693,CREG,Smart Powerr Corp.,2018,income,eps,-76.22,USD/shares
+2068005,0000721693,CREG,Smart Powerr Corp.,2018,income,diluted_eps,-76.22,USD/shares
+2068021,0000721693,CREG,Smart Powerr Corp.,2018,balance,total_assets,171436932.0,USD
+2068037,0000721693,CREG,Smart Powerr Corp.,2018,balance,current_assets,75906044.0,USD
+2068054,0000721693,CREG,Smart Powerr Corp.,2018,balance,cash,53223142.0,USD
+2068071,0000721693,CREG,Smart Powerr Corp.,2018,balance,non_current_assets,95530888.0,USD
+2068087,0000721693,CREG,Smart Powerr Corp.,2018,balance,ppe_net,27495049.0,USD
+2068104,0000721693,CREG,Smart Powerr Corp.,2018,balance,total_liabilities,88257663.0,USD
+2068120,0000721693,CREG,Smart Powerr Corp.,2018,balance,current_liabilities,76735028.0,USD
+2068136,0000721693,CREG,Smart Powerr Corp.,2018,balance,accounts_payable,5591876.0,USD
+2068152,0000721693,CREG,Smart Powerr Corp.,2018,balance,non_current_liabilities,11522635.0,USD
+2068172,0000721693,CREG,Smart Powerr Corp.,2018,balance,total_equity,86723893.0,USD
+2068195,0000721693,CREG,Smart Powerr Corp.,2018,balance,shares_outstanding,1029528.0,shares
+2068208,0000721693,CREG,Smart Powerr Corp.,2018,cashflow,operating_cf,2168285.0,USD
+2068239,0000721693,CREG,Smart Powerr Corp.,2018,cashflow,financing_cf,3689190.0,USD

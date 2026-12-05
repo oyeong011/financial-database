@@ -117933,3 +117933,28 @@ id,cik,ticker,company_name,fiscal_year,statement_type,field_name,value,unit
 2067861,0001882198,AGXI,Athena Technology Acquisition Corp. II,2025,cashflow,investing_cf,3479116.0,USD
 2067864,0001882198,AGXI,Athena Technology Acquisition Corp. II,2025,cashflow,financing_cf,-2435294.0,USD
 2067867,0001882198,AGXI,Athena Technology Acquisition Corp. II,2025,cashflow,share_buyback,3335294.0,USD
+2067876,0000721693,CREG,Smart Powerr Corp.,2025,income,revenue,262509.0,USD
+2067882,0000721693,CREG,Smart Powerr Corp.,2025,income,cost_of_revenue,145895.0,USD
+2067892,0000721693,CREG,Smart Powerr Corp.,2025,income,gross_profit,116614.0,USD
+2067908,0000721693,CREG,Smart Powerr Corp.,2025,income,operating_income,-3015605.0,USD
+2067922,0000721693,CREG,Smart Powerr Corp.,2025,income,operating_expenses,3132219.0,USD
+2067949,0000721693,CREG,Smart Powerr Corp.,2025,income,pretax_income,-2859505.0,USD
+2067964,0000721693,CREG,Smart Powerr Corp.,2025,income,income_tax,40536.0,USD
+2067980,0000721693,CREG,Smart Powerr Corp.,2025,income,net_income,-2900041.0,USD
+2067996,0000721693,CREG,Smart Powerr Corp.,2025,income,eps,-0.19,USD/shares
+2068012,0000721693,CREG,Smart Powerr Corp.,2025,income,diluted_eps,-0.19,USD/shares
+2068028,0000721693,CREG,Smart Powerr Corp.,2025,balance,total_assets,157642666.0,USD
+2068044,0000721693,CREG,Smart Powerr Corp.,2025,balance,current_assets,156824664.0,USD
+2068078,0000721693,CREG,Smart Powerr Corp.,2025,balance,non_current_assets,818002.0,USD
+2068093,0000721693,CREG,Smart Powerr Corp.,2025,balance,ppe_net,4045.0,USD
+2068095,0000721693,CREG,Smart Powerr Corp.,2025,balance,intangible_assets,752865.0,USD
+2068111,0000721693,CREG,Smart Powerr Corp.,2025,balance,total_liabilities,14493075.0,USD
+2068127,0000721693,CREG,Smart Powerr Corp.,2025,balance,current_liabilities,11142450.0,USD
+2068143,0000721693,CREG,Smart Powerr Corp.,2025,balance,accounts_payable,122240.0,USD
+2068159,0000721693,CREG,Smart Powerr Corp.,2025,balance,non_current_liabilities,3350625.0,USD
+2068179,0000721693,CREG,Smart Powerr Corp.,2025,balance,total_equity,143149591.0,USD
+2068186,0000721693,CREG,Smart Powerr Corp.,2025,balance,retained_earnings,-64956424.0,USD
+2068202,0000721693,CREG,Smart Powerr Corp.,2025,balance,shares_outstanding,20951878.0,shares
+2068215,0000721693,CREG,Smart Powerr Corp.,2025,cashflow,operating_cf,66908783.0,USD
+2068226,0000721693,CREG,Smart Powerr Corp.,2025,cashflow,investing_cf,-99473027.0,USD
+2068243,0000721693,CREG,Smart Powerr Corp.,2025,cashflow,financing_cf,32137831.0,USD

@@ -90934,26 +90934,26 @@ id,cik,ticker,company_name,fiscal_year,statement_type,field_name,value,unit
 283975,0001847345,ASBP,"Aspire Biopharma Holdings, Inc.",2022,cashflow,operating_cf,-1408786.0,USD
 283978,0001847345,ASBP,"Aspire Biopharma Holdings, Inc.",2022,cashflow,investing_cf,-294687500.0,USD
 283981,0001847345,ASBP,"Aspire Biopharma Holdings, Inc.",2022,cashflow,financing_cf,296593545.0,USD
-283986,0000721693,CREG,Smart Powerr Corp.,2022,income,operating_income,-808154.0,USD
-283989,0000721693,CREG,Smart Powerr Corp.,2022,income,operating_expenses,808154.0,USD
-283992,0000721693,CREG,Smart Powerr Corp.,2022,income,rd_expense,1000000.0,USD
-283996,0000721693,CREG,Smart Powerr Corp.,2022,income,pretax_income,-12283330.0,USD
-284001,0000721693,CREG,Smart Powerr Corp.,2022,income,net_income,-12230190.0,USD
-284004,0000721693,CREG,Smart Powerr Corp.,2022,income,eps,-2.18,USD/shares
-284007,0000721693,CREG,Smart Powerr Corp.,2022,income,diluted_eps,-2.18,USD/shares
-284010,0000721693,CREG,Smart Powerr Corp.,2022,balance,total_assets,153272462.0,USD
-284013,0000721693,CREG,Smart Powerr Corp.,2022,balance,current_assets,153116993.0,USD
-284016,0000721693,CREG,Smart Powerr Corp.,2022,balance,cash,152011887.0,USD
-284018,0000721693,CREG,Smart Powerr Corp.,2022,balance,non_current_assets,155469.0,USD
-284021,0000721693,CREG,Smart Powerr Corp.,2022,balance,ppe_net,5728.0,USD
-284024,0000721693,CREG,Smart Powerr Corp.,2022,balance,total_liabilities,28514277.0,USD
-284027,0000721693,CREG,Smart Powerr Corp.,2022,balance,current_liabilities,23883024.0,USD
-284030,0000721693,CREG,Smart Powerr Corp.,2022,balance,accounts_payable,77854.0,USD
-284033,0000721693,CREG,Smart Powerr Corp.,2022,balance,non_current_liabilities,4631253.0,USD
-284036,0000721693,CREG,Smart Powerr Corp.,2022,balance,total_equity,92154193.0,USD
-284039,0000721693,CREG,Smart Powerr Corp.,2022,balance,retained_earnings,-55281680.0,USD
-284042,0000721693,CREG,Smart Powerr Corp.,2022,balance,shares_outstanding,7044408.0,shares
-284045,0000721693,CREG,Smart Powerr Corp.,2022,cashflow,operating_cf,-1612458.0,USD
+283986,0000721693,CREG,Smart Powerr Corp.,2022,income,operating_income,-3880433.0,USD
+283989,0000721693,CREG,Smart Powerr Corp.,2022,income,operating_expenses,3880433.0,USD
+283992,0000721693,CREG,Smart Powerr Corp.,2022,income,rd_expense,650000.0,USD
+283996,0000721693,CREG,Smart Powerr Corp.,2022,income,pretax_income,-4387675.0,USD
+284001,0000721693,CREG,Smart Powerr Corp.,2022,income,net_income,-4457327.0,USD
+284004,0000721693,CREG,Smart Powerr Corp.,2022,income,eps,-0.61,USD/shares
+284007,0000721693,CREG,Smart Powerr Corp.,2022,income,diluted_eps,-0.61,USD/shares
+284010,0000721693,CREG,Smart Powerr Corp.,2022,balance,total_assets,139135705.0,USD
+284013,0000721693,CREG,Smart Powerr Corp.,2022,balance,current_assets,139131052.0,USD
+284016,0000721693,CREG,Smart Powerr Corp.,2022,balance,cash,138813673.0,USD
+284018,0000721693,CREG,Smart Powerr Corp.,2022,balance,non_current_assets,4653.0,USD
+284021,0000721693,CREG,Smart Powerr Corp.,2022,balance,ppe_net,4653.0,USD
+284024,0000721693,CREG,Smart Powerr Corp.,2022,balance,total_liabilities,28342512.0,USD
+284027,0000721693,CREG,Smart Powerr Corp.,2022,balance,current_liabilities,24383887.0,USD
+284030,0000721693,CREG,Smart Powerr Corp.,2022,balance,accounts_payable,71271.0,USD
+284033,0000721693,CREG,Smart Powerr Corp.,2022,balance,non_current_liabilities,3958625.0,USD
+284036,0000721693,CREG,Smart Powerr Corp.,2022,balance,total_equity,110793193.0,USD
+284039,0000721693,CREG,Smart Powerr Corp.,2022,balance,retained_earnings,-59726943.0,USD
+284042,0000721693,CREG,Smart Powerr Corp.,2022,balance,shares_outstanding,7391996.0,shares
+284045,0000721693,CREG,Smart Powerr Corp.,2022,cashflow,operating_cf,-351880.0,USD
 284051,0000721693,CREG,Smart Powerr Corp.,2022,cashflow,financing_cf,42561721.0,USD
 284056,0001868419,CYCU,"Cycurion, Inc.",2022,income,operating_income,-2016596.0,USD
 284061,0001868419,CYCU,"Cycurion, Inc.",2022,income,pretax_income,-450186.0,USD
@@ -112780,3 +112780,6 @@ id,cik,ticker,company_name,fiscal_year,statement_type,field_name,value,unit
 2067846,0001882198,AGXI,Athena Technology Acquisition Corp. II,2022,balance,total_equity,-8769272.0,USD
 2067851,0001882198,AGXI,Athena Technology Acquisition Corp. II,2022,balance,retained_earnings,-8770255.0,USD
 2067855,0001882198,AGXI,Athena Technology Acquisition Corp. II,2022,cashflow,operating_cf,-1107579.0,USD
+2067938,0000721693,CREG,Smart Powerr Corp.,2022,income,interest_expense,229015.0,USD
+2067961,0000721693,CREG,Smart Powerr Corp.,2022,income,income_tax,69652.0,USD
+2068216,0000721693,CREG,Smart Powerr Corp.,2022,cashflow,depreciation,612.0,USD

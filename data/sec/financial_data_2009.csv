@@ -32957,3 +32957,4 @@ id,cik,ticker,company_name,fiscal_year,statement_type,field_name,value,unit
 2067345,0000740806,FMBM,F&M BANK CORP,2009,cashflow,debt_repaid,32350131.0,USD
 2067540,0001282631,NLST,NETLIST INC,2009,balance,cash,9942000.0,USD
 2067663,0001282631,NLST,NETLIST INC,2009,balance,total_equity,19269000.0,USD
+2068045,0000721693,CREG,Smart Powerr Corp.,2009,balance,cash,1111943.0,USD
