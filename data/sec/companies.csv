@@ -4997,7 +4997,7 @@ cik,ticker,company_name,exchange,collected_at,status
 0001291855,SPCB,SuperCom Ltd,Nasdaq,2026-10-16 01:40:55,done
 0000788611,NTRP,"NextTrip, Inc.",Nasdaq,2026-10-16 01:47:05,done
 0000718332,RAVE,"RAVE RESTAURANT GROUP, INC.",Nasdaq,2026-10-16 01:46:07,done
-0001951229,RITR,Reitar Logtech Holdings Ltd,Nasdaq,2026-04-06 09:02:49,done
+0001951229,RITR,Reitar Logtech Holdings Ltd,Nasdaq,2026-12-09 22:00:10,done
 0001907223,GRML,Greenland Mines Ltd,Nasdaq,2026-10-16 02:13:23,done
 0001661059,NXTC,"NextCure, Inc.",Nasdaq,2026-10-16 01:46:16,done
 0000081955,RAND,RAND CAPITAL CORP,Nasdaq,2026-10-16 01:46:33,done
@@ -6335,3 +6335,4 @@ cik,ticker,company_name,exchange,collected_at,status
 0002161815,BN,Brookfield Corp Ltd.,NYSE,2026-12-04 22:00:08,done
 0002152859,NVGS,Navigator Gas plc,NYSE,2026-12-04 22:00:09,done
 0002137779,RACV,Research Alliance Corp V,Nasdaq,2026-12-04 22:00:11,done
+0002145470,SMDS,DS SMITH PLC,NYSE,2026-12-09 22:00:10,done
