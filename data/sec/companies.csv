@@ -6336,3 +6336,6 @@ cik,ticker,company_name,exchange,collected_at,status
 0002152859,NVGS,Navigator Gas plc,NYSE,2026-12-04 22:00:09,done
 0002137779,RACV,Research Alliance Corp V,Nasdaq,2026-12-04 22:00:11,done
 0002145470,SMDS,DS SMITH PLC,NYSE,2026-12-09 22:00:10,done
+0001947463,NACB,"National Capital Bancorp, Inc.",Nasdaq,2026-12-14 22:02:09,done
+0002140859,TLWR,Talawar Tx Inc.,Nasdaq,2026-12-14 22:02:10,done
+0000930245,AASE,Agassi Sports Entertainment Corp.,Nasdaq,2026-12-14 22:02:12,done

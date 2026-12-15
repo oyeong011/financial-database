@@ -66476,3 +66476,24 @@ id,cik,ticker,company_name,fiscal_year,statement_type,field_name,value,unit
 2068169,0000721693,CREG,Smart Powerr Corp.,2015,balance,total_equity,213493182.0,USD
 2068192,0000721693,CREG,Smart Powerr Corp.,2015,balance,shares_outstanding,8310198.0,shares
 2068232,0000721693,CREG,Smart Powerr Corp.,2015,cashflow,capex,19842.0,USD
+2068249,0000930245,AASE,Agassi Sports Entertainment Corp.,2015,income,revenue,2017102.0,USD
+2068255,0000930245,AASE,Agassi Sports Entertainment Corp.,2015,income,cost_of_revenue,620296.0,USD
+2068261,0000930245,AASE,Agassi Sports Entertainment Corp.,2015,income,gross_profit,1396806.0,USD
+2068264,0000930245,AASE,Agassi Sports Entertainment Corp.,2015,income,operating_income,-354661.0,USD
+2068279,0000930245,AASE,Agassi Sports Entertainment Corp.,2015,income,sga_expense,352751.0,USD
+2068290,0000930245,AASE,Agassi Sports Entertainment Corp.,2015,income,interest_expense,409528.0,USD
+2068313,0000930245,AASE,Agassi Sports Entertainment Corp.,2015,income,net_income,719390.0,USD
+2068329,0000930245,AASE,Agassi Sports Entertainment Corp.,2015,balance,total_assets,566842.0,USD
+2068345,0000930245,AASE,Agassi Sports Entertainment Corp.,2015,balance,current_assets,565487.0,USD
+2068362,0000930245,AASE,Agassi Sports Entertainment Corp.,2015,balance,cash,5856.0,USD
+2068370,0000930245,AASE,Agassi Sports Entertainment Corp.,2015,balance,accounts_receivable,18339.0,USD
+2068376,0000930245,AASE,Agassi Sports Entertainment Corp.,2015,balance,ppe_net,1355.0,USD
+2068387,0000930245,AASE,Agassi Sports Entertainment Corp.,2015,balance,current_liabilities,13883401.0,USD
+2068403,0000930245,AASE,Agassi Sports Entertainment Corp.,2015,balance,non_current_liabilities,694061.0,USD
+2068410,0000930245,AASE,Agassi Sports Entertainment Corp.,2015,balance,total_equity,-13316559.0,USD
+2068426,0000930245,AASE,Agassi Sports Entertainment Corp.,2015,balance,retained_earnings,-28169696.0,USD
+2068442,0000930245,AASE,Agassi Sports Entertainment Corp.,2015,balance,shares_outstanding,4624123.0,shares
+2068458,0000930245,AASE,Agassi Sports Entertainment Corp.,2015,cashflow,operating_cf,-418265.0,USD
+2068476,0000930245,AASE,Agassi Sports Entertainment Corp.,2015,cashflow,investing_cf,-36240.0,USD
+2068485,0000930245,AASE,Agassi Sports Entertainment Corp.,2015,cashflow,capex,36240.0,USD
+2068492,0000930245,AASE,Agassi Sports Entertainment Corp.,2015,cashflow,financing_cf,414609.0,USD

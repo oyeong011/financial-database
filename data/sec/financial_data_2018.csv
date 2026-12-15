@@ -80684,3 +80684,15 @@ id,cik,ticker,company_name,fiscal_year,statement_type,field_name,value,unit
 2068195,0000721693,CREG,Smart Powerr Corp.,2018,balance,shares_outstanding,1029528.0,shares
 2068208,0000721693,CREG,Smart Powerr Corp.,2018,cashflow,operating_cf,2168285.0,USD
 2068239,0000721693,CREG,Smart Powerr Corp.,2018,cashflow,financing_cf,3689190.0,USD
+2068267,0000930245,AASE,Agassi Sports Entertainment Corp.,2018,income,operating_income,-80774.0,USD
+2068282,0000930245,AASE,Agassi Sports Entertainment Corp.,2018,income,sga_expense,80719.0,USD
+2068297,0000930245,AASE,Agassi Sports Entertainment Corp.,2018,income,pretax_income,-80774.0,USD
+2068316,0000930245,AASE,Agassi Sports Entertainment Corp.,2018,income,net_income,80774.0,USD
+2068332,0000930245,AASE,Agassi Sports Entertainment Corp.,2018,balance,total_assets,14215.0,USD
+2068348,0000930245,AASE,Agassi Sports Entertainment Corp.,2018,balance,current_assets,14215.0,USD
+2068390,0000930245,AASE,Agassi Sports Entertainment Corp.,2018,balance,current_liabilities,244145.0,USD
+2068413,0000930245,AASE,Agassi Sports Entertainment Corp.,2018,balance,total_equity,-229930.0,USD
+2068429,0000930245,AASE,Agassi Sports Entertainment Corp.,2018,balance,retained_earnings,-28964500.0,USD
+2068445,0000930245,AASE,Agassi Sports Entertainment Corp.,2018,balance,shares_outstanding,5624123.0,shares
+2068461,0000930245,AASE,Agassi Sports Entertainment Corp.,2018,cashflow,operating_cf,-78073.0,USD
+2068495,0000930245,AASE,Agassi Sports Entertainment Corp.,2018,cashflow,financing_cf,78073.0,USD

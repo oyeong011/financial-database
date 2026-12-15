@@ -117535,3 +117535,13 @@ id,cik,ticker,company_name,fiscal_year,statement_type,field_name,value,unit
 2067859,0001882198,AGXI,Athena Technology Acquisition Corp. II,2023,cashflow,investing_cf,241607033.0,USD
 2067862,0001882198,AGXI,Athena Technology Acquisition Corp. II,2023,cashflow,financing_cf,-239304919.0,USD
 2067865,0001882198,AGXI,Athena Technology Acquisition Corp. II,2023,cashflow,share_buyback,239604919.0,USD
+2068272,0000930245,AASE,Agassi Sports Entertainment Corp.,2023,income,operating_income,-69875.0,USD
+2068321,0000930245,AASE,Agassi Sports Entertainment Corp.,2023,income,net_income,-69875.0,USD
+2068337,0000930245,AASE,Agassi Sports Entertainment Corp.,2023,balance,total_assets,38.0,USD
+2068353,0000930245,AASE,Agassi Sports Entertainment Corp.,2023,balance,current_assets,38.0,USD
+2068395,0000930245,AASE,Agassi Sports Entertainment Corp.,2023,balance,current_liabilities,610287.0,USD
+2068418,0000930245,AASE,Agassi Sports Entertainment Corp.,2023,balance,total_equity,-610249.0,USD
+2068434,0000930245,AASE,Agassi Sports Entertainment Corp.,2023,balance,retained_earnings,-29344820.0,USD
+2068450,0000930245,AASE,Agassi Sports Entertainment Corp.,2023,balance,shares_outstanding,5658123.0,shares
+2068466,0000930245,AASE,Agassi Sports Entertainment Corp.,2023,cashflow,operating_cf,-56229.0,USD
+2068500,0000930245,AASE,Agassi Sports Entertainment Corp.,2023,cashflow,financing_cf,56229.0,USD

@@ -121029,3 +121029,19 @@ id,cik,ticker,company_name,fiscal_year,statement_type,field_name,value,unit
 2067863,0001882198,AGXI,Athena Technology Acquisition Corp. II,2024,cashflow,financing_cf,-20309754.0,USD
 2067866,0001882198,AGXI,Athena Technology Acquisition Corp. II,2024,cashflow,share_buyback,21677622.0,USD
 2068094,0000721693,CREG,Smart Powerr Corp.,2024,balance,intangible_assets,3875.0,USD
+2068273,0000930245,AASE,Agassi Sports Entertainment Corp.,2024,income,operating_income,-793749.0,USD
+2068302,0000930245,AASE,Agassi Sports Entertainment Corp.,2024,income,pretax_income,-793749.0,USD
+2068322,0000930245,AASE,Agassi Sports Entertainment Corp.,2024,income,net_income,-793749.0,USD
+2068338,0000930245,AASE,Agassi Sports Entertainment Corp.,2024,balance,total_assets,2329060.0,USD
+2068354,0000930245,AASE,Agassi Sports Entertainment Corp.,2024,balance,current_assets,2319280.0,USD
+2068363,0000930245,AASE,Agassi Sports Entertainment Corp.,2024,balance,cash,2319242.0,USD
+2068379,0000930245,AASE,Agassi Sports Entertainment Corp.,2024,balance,ppe_net,9780.0,USD
+2068396,0000930245,AASE,Agassi Sports Entertainment Corp.,2024,balance,current_liabilities,46915.0,USD
+2068419,0000930245,AASE,Agassi Sports Entertainment Corp.,2024,balance,total_equity,2282145.0,USD
+2068435,0000930245,AASE,Agassi Sports Entertainment Corp.,2024,balance,retained_earnings,-30138568.0,USD
+2068451,0000930245,AASE,Agassi Sports Entertainment Corp.,2024,balance,shares_outstanding,9785056.0,shares
+2068467,0000930245,AASE,Agassi Sports Entertainment Corp.,2024,cashflow,operating_cf,-149377.0,USD
+2068469,0000930245,AASE,Agassi Sports Entertainment Corp.,2024,cashflow,depreciation,270.0,USD
+2068478,0000930245,AASE,Agassi Sports Entertainment Corp.,2024,cashflow,investing_cf,-10050.0,USD
+2068486,0000930245,AASE,Agassi Sports Entertainment Corp.,2024,cashflow,capex,10050.0,USD
+2068501,0000930245,AASE,Agassi Sports Entertainment Corp.,2024,cashflow,financing_cf,2478669.0,USD
