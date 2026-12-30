@@ -117545,3 +117545,28 @@ id,cik,ticker,company_name,fiscal_year,statement_type,field_name,value,unit
 2068450,0000930245,AASE,Agassi Sports Entertainment Corp.,2023,balance,shares_outstanding,5658123.0,shares
 2068466,0000930245,AASE,Agassi Sports Entertainment Corp.,2023,cashflow,operating_cf,-56229.0,USD
 2068500,0000930245,AASE,Agassi Sports Entertainment Corp.,2023,cashflow,financing_cf,56229.0,USD
+2068503,0001938338,GLTK,GlobalTech Corp,2023,income,revenue,10613766.0,USD
+2068507,0001938338,GLTK,GlobalTech Corp,2023,income,cost_of_revenue,10680846.0,USD
+2068510,0001938338,GLTK,GlobalTech Corp,2023,income,operating_income,-10479343.0,USD
+2068514,0001938338,GLTK,GlobalTech Corp,2023,income,interest_expense,2153678.0,USD
+2068516,0001938338,GLTK,GlobalTech Corp,2023,income,pretax_income,-8173178.0,USD
+2068520,0001938338,GLTK,GlobalTech Corp,2023,income,income_tax,151780.0,USD
+2068524,0001938338,GLTK,GlobalTech Corp,2023,income,net_income,-8324958.0,USD
+2068529,0001938338,GLTK,GlobalTech Corp,2023,income,diluted_eps,-0.03,USD/shares
+2068533,0001938338,GLTK,GlobalTech Corp,2023,balance,total_assets,57287121.0,USD
+2068537,0001938338,GLTK,GlobalTech Corp,2023,balance,current_assets,14660921.0,USD
+2068541,0001938338,GLTK,GlobalTech Corp,2023,balance,cash,908097.0,USD
+2068545,0001938338,GLTK,GlobalTech Corp,2023,balance,short_term_investments,149427.0,USD
+2068549,0001938338,GLTK,GlobalTech Corp,2023,balance,accounts_receivable,4045485.0,USD
+2068553,0001938338,GLTK,GlobalTech Corp,2023,balance,inventories,859271.0,USD
+2068557,0001938338,GLTK,GlobalTech Corp,2023,balance,ppe_net,17904180.0,USD
+2068563,0001938338,GLTK,GlobalTech Corp,2023,balance,total_liabilities,45060867.0,USD
+2068567,0001938338,GLTK,GlobalTech Corp,2023,balance,current_liabilities,37727491.0,USD
+2068570,0001938338,GLTK,GlobalTech Corp,2023,balance,non_current_liabilities,7333376.0,USD
+2068575,0001938338,GLTK,GlobalTech Corp,2023,balance,total_equity,12226254.0,USD
+2068579,0001938338,GLTK,GlobalTech Corp,2023,balance,retained_earnings,-36484513.0,USD
+2068585,0001938338,GLTK,GlobalTech Corp,2023,cashflow,operating_cf,-2938807.0,USD
+2068591,0001938338,GLTK,GlobalTech Corp,2023,cashflow,investing_cf,-130213.0,USD
+2068594,0001938338,GLTK,GlobalTech Corp,2023,cashflow,capex,131987.0,USD
+2068598,0001938338,GLTK,GlobalTech Corp,2023,cashflow,financing_cf,-279472.0,USD
+2068602,0001938338,GLTK,GlobalTech Corp,2023,cashflow,debt_repaid,279472.0,USD

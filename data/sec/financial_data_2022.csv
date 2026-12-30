@@ -112794,3 +112794,25 @@ id,cik,ticker,company_name,fiscal_year,statement_type,field_name,value,unit
 2068449,0000930245,AASE,Agassi Sports Entertainment Corp.,2022,balance,shares_outstanding,5658123.0,shares
 2068465,0000930245,AASE,Agassi Sports Entertainment Corp.,2022,cashflow,operating_cf,-59558.0,USD
 2068499,0000930245,AASE,Agassi Sports Entertainment Corp.,2022,cashflow,financing_cf,59558.0,USD
+2068502,0001938338,GLTK,GlobalTech Corp,2022,income,revenue,11620515.0,USD
+2068506,0001938338,GLTK,GlobalTech Corp,2022,income,cost_of_revenue,11713941.0,USD
+2068509,0001938338,GLTK,GlobalTech Corp,2022,income,operating_income,-11058302.0,USD
+2068513,0001938338,GLTK,GlobalTech Corp,2022,income,interest_expense,1820606.0,USD
+2068515,0001938338,GLTK,GlobalTech Corp,2022,income,pretax_income,-12200333.0,USD
+2068519,0001938338,GLTK,GlobalTech Corp,2022,income,income_tax,222475.0,USD
+2068523,0001938338,GLTK,GlobalTech Corp,2022,income,net_income,-12422808.0,USD
+2068532,0001938338,GLTK,GlobalTech Corp,2022,balance,total_assets,67136972.0,USD
+2068536,0001938338,GLTK,GlobalTech Corp,2022,balance,current_assets,12523848.0,USD
+2068540,0001938338,GLTK,GlobalTech Corp,2022,balance,cash,756231.0,USD
+2068544,0001938338,GLTK,GlobalTech Corp,2022,balance,short_term_investments,171529.0,USD
+2068548,0001938338,GLTK,GlobalTech Corp,2022,balance,accounts_receivable,3302580.0,USD
+2068552,0001938338,GLTK,GlobalTech Corp,2022,balance,inventories,1066725.0,USD
+2068556,0001938338,GLTK,GlobalTech Corp,2022,balance,ppe_net,23715533.0,USD
+2068562,0001938338,GLTK,GlobalTech Corp,2022,balance,total_liabilities,48796041.0,USD
+2068566,0001938338,GLTK,GlobalTech Corp,2022,balance,current_liabilities,38546677.0,USD
+2068574,0001938338,GLTK,GlobalTech Corp,2022,balance,total_equity,18340931.0,USD
+2068578,0001938338,GLTK,GlobalTech Corp,2022,balance,retained_earnings,-35079562.0,USD
+2068584,0001938338,GLTK,GlobalTech Corp,2022,cashflow,operating_cf,-7588222.0,USD
+2068590,0001938338,GLTK,GlobalTech Corp,2022,cashflow,investing_cf,79668.0,USD
+2068597,0001938338,GLTK,GlobalTech Corp,2022,cashflow,financing_cf,-682982.0,USD
+2068601,0001938338,GLTK,GlobalTech Corp,2022,cashflow,debt_repaid,293795.0,USD

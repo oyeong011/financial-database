@@ -117973,3 +117973,30 @@ id,cik,ticker,company_name,fiscal_year,statement_type,field_name,value,unit
 2068468,0000930245,AASE,Agassi Sports Entertainment Corp.,2025,cashflow,operating_cf,-2198494.0,USD
 2068470,0000930245,AASE,Agassi Sports Entertainment Corp.,2025,cashflow,depreciation,13999.0,USD
 2068479,0000930245,AASE,Agassi Sports Entertainment Corp.,2025,cashflow,investing_cf,-25000.0,USD
+2068505,0001938338,GLTK,GlobalTech Corp,2025,income,revenue,22068599.0,USD
+2068512,0001938338,GLTK,GlobalTech Corp,2025,income,operating_income,-3730392.0,USD
+2068518,0001938338,GLTK,GlobalTech Corp,2025,income,pretax_income,-2859445.0,USD
+2068522,0001938338,GLTK,GlobalTech Corp,2025,income,income_tax,287802.0,USD
+2068526,0001938338,GLTK,GlobalTech Corp,2025,income,net_income,-3147247.0,USD
+2068528,0001938338,GLTK,GlobalTech Corp,2025,income,eps,-0.012,USD/shares
+2068531,0001938338,GLTK,GlobalTech Corp,2025,income,diluted_eps,-0.012,USD/shares
+2068535,0001938338,GLTK,GlobalTech Corp,2025,balance,total_assets,103145841.0,USD
+2068539,0001938338,GLTK,GlobalTech Corp,2025,balance,current_assets,25508797.0,USD
+2068543,0001938338,GLTK,GlobalTech Corp,2025,balance,cash,528717.0,USD
+2068547,0001938338,GLTK,GlobalTech Corp,2025,balance,short_term_investments,1037131.0,USD
+2068551,0001938338,GLTK,GlobalTech Corp,2025,balance,accounts_receivable,8283057.0,USD
+2068555,0001938338,GLTK,GlobalTech Corp,2025,balance,inventories,835010.0,USD
+2068559,0001938338,GLTK,GlobalTech Corp,2025,balance,ppe_net,16074411.0,USD
+2068561,0001938338,GLTK,GlobalTech Corp,2025,balance,goodwill,4826375.0,USD
+2068565,0001938338,GLTK,GlobalTech Corp,2025,balance,total_liabilities,63312175.0,USD
+2068569,0001938338,GLTK,GlobalTech Corp,2025,balance,current_liabilities,55288161.0,USD
+2068572,0001938338,GLTK,GlobalTech Corp,2025,balance,non_current_liabilities,8024014.0,USD
+2068577,0001938338,GLTK,GlobalTech Corp,2025,balance,total_equity,-20280894.0,USD
+2068581,0001938338,GLTK,GlobalTech Corp,2025,balance,retained_earnings,-39824105.0,USD
+2068583,0001938338,GLTK,GlobalTech Corp,2025,balance,shares_outstanding,150719091.0,shares
+2068587,0001938338,GLTK,GlobalTech Corp,2025,cashflow,operating_cf,-1514638.0,USD
+2068589,0001938338,GLTK,GlobalTech Corp,2025,cashflow,depreciation,2134459.0,USD
+2068593,0001938338,GLTK,GlobalTech Corp,2025,cashflow,investing_cf,-3736572.0,USD
+2068596,0001938338,GLTK,GlobalTech Corp,2025,cashflow,capex,307237.0,USD
+2068600,0001938338,GLTK,GlobalTech Corp,2025,cashflow,financing_cf,3247073.0,USD
+2068604,0001938338,GLTK,GlobalTech Corp,2025,cashflow,debt_repaid,198072.0,USD

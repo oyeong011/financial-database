@@ -101182,3 +101182,4 @@ id,cik,ticker,company_name,fiscal_year,statement_type,field_name,value,unit
 2068448,0000930245,AASE,Agassi Sports Entertainment Corp.,2021,balance,shares_outstanding,5658123.0,shares
 2068464,0000930245,AASE,Agassi Sports Entertainment Corp.,2021,cashflow,operating_cf,-109833.0,USD
 2068498,0000930245,AASE,Agassi Sports Entertainment Corp.,2021,cashflow,financing_cf,109833.0,USD
+2068573,0001938338,GLTK,GlobalTech Corp,2021,balance,total_equity,25736430.0,USD
